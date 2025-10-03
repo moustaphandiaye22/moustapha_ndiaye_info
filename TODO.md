@@ -1,0 +1,4 @@
+- [x] Adjust profile image to fill the circle
+- [x] Add WhatsApp link with number 781562041
+- [x] Replace X logo with real X logo in link-card
+- [x] Replace X logo with real X logo in footer social-icon
